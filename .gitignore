@@ -1,0 +1,36 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# Java build
+target/
+*.class
+*.jar
+*.war
+
+# Logs
+logs/
+*.log
+
+# Node
+node_modules/
+dist/
+.npm
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Temp
+*.tmp
+*.pid
+*.pids
