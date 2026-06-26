@@ -11,7 +11,6 @@ import com.qidian.common.entity.Chapter;
 import com.qidian.common.entity.Novel;
 import com.qidian.common.exception.BizException;
 import com.qidian.novel.feign.UserFeignClient;
-import com.qidian.novel.mapper.PurchaseMapper;
 import com.qidian.novel.mapper.CategoryMapper;
 import com.qidian.common.entity.Purchase;
 import com.qidian.novel.mapper.PurchaseMapper;
