@@ -131,6 +131,7 @@ function handleLogout() {
   display: flex;
   flex-direction: column;
   background: var(--bg-deep);
+  overflow-x: hidden;
 }
 
 /* ---- Header ---- */
